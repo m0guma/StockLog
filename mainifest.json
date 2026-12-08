@@ -1,7 +1,7 @@
 {
   "name": "StockLog － 貯めて実行して記録するTodoアプリ",
   "short_name": "ろじかるクエスト",
-  "description": "貯めて実行して記録するTodoアプリ",",
+  "description": "貯めて実行して記録するTodoアプリ",
   "start_url": "/StockLog/index.html",
   "display": "standalone",
   "background_color": "#f0f9ff",
